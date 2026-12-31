@@ -1,0 +1,27 @@
+enum ArtManifest {
+    static let names: [String] = [
+        "TrayScene", "LinenDesk", "GardenBed", "PaperWeave",
+        "KnockFabric", "SandPuff", "TabGarden", "PebbleSmile",
+        "StoneWorried", "StoneCalm", "StoneHappy", "StoneSleep",
+        "StoneHit", "Rock1", "Rock2", "Rock3",
+        "Rock4", "Rock5", "Rock6", "Rock7",
+        "Rock8", "Shard1", "Shard2", "Shard3",
+        "Shard4", "Ornament_moss", "Ornament_sprout", "Ornament_daisy",
+        "Ornament_clover", "Ornament_bamboo", "Ornament_mushroom", "Ornament_basin",
+        "Ornament_pine", "Ornament_lantern", "Ornament_koi", "Ornament_cat",
+        "Ornament_maple", "Ornament_bridge", "Ornament_lotus", "Ornament_rabbit",
+        "Ornament_cherry", "Ornament_finch", "Ornament_bell", "Ornament_frog",
+        "Ornament_gate", "Ornament_heron", "Ornament_hydrangea", "Ornament_turtle",
+        "Ornament_pagoda", "SmallTrayScene", "SmallGardenBed", "SmallKnockFabric",
+        "SmallStoneWorried", "SmallStoneCalm", "SmallStoneHappy", "SmallStoneSleep",
+        "SmallPebbleSmile", "SmallRock1", "SmallRock2", "SmallRock3",
+        "SmallRock4", "SmallRock5", "SmallRock6", "SmallRock7",
+        "SmallRock8", "SmallOrnament_moss", "SmallOrnament_sprout", "SmallOrnament_daisy",
+        "SmallOrnament_clover", "SmallOrnament_bamboo", "SmallOrnament_mushroom", "SmallOrnament_basin",
+        "SmallOrnament_pine", "SmallOrnament_lantern", "SmallOrnament_koi", "SmallOrnament_cat",
+        "SmallOrnament_maple", "SmallOrnament_bridge", "SmallOrnament_lotus", "SmallOrnament_rabbit",
+        "SmallOrnament_cherry", "SmallOrnament_finch", "SmallOrnament_bell", "SmallOrnament_frog",
+        "SmallOrnament_gate", "SmallOrnament_heron", "SmallOrnament_hydrangea", "SmallOrnament_turtle",
+        "SmallOrnament_pagoda",
+    ]
+}
